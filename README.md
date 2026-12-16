@@ -8,7 +8,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://zyadmoataz.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zyad-moataz)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-16A34A?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201012766890?text=Hi%20Zyad%2C%20I%20reviewed%20your%20GitHub%20profile%20and%20would%20like%20to%20connect%20regarding%20a%20Frontend%20Engineering%20role.)
-[![Email](https://img.shields.io/badge/Email-1D4ED8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ziaadmoataz@gmail.com?subject=Frontend%20Engineer%20Opportunity)
+[![Email](https://img.shields.io/badge/Email-1D4ED8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zyadmoaataz@gmail.com?subject=Frontend%20Engineer%20Opportunity)
 
 </div>
 
@@ -57,4 +57,4 @@ Every pinned repository below runs live in production on Vercel with strict Type
 ### Let's Connect
 
 Open to **Mid Frontend Engineer** roles — **Full-Time, Part-Time, Contract & Freelance** (Remote, Cairo Hybrid, or Relocation).  
-Reach out directly via **[Email](mailto:ziaadmoataz@gmail.com?subject=Frontend%20Engineer%20Opportunity)** or **[WhatsApp](https://wa.me/201012766890?text=Hi%20Zyad%2C%20I%20saw%20your%20GitHub%20profile%20and%20would%20like%20to%20connect%20regarding%20a%20Frontend%20Engineering%20role.)**.
+Reach out directly via **[Email](mailto:zyadmoaataz@gmail.com?subject=Frontend%20Engineer%20Opportunity)** or **[WhatsApp](https://wa.me/201012766890?text=Hi%20Zyad%2C%20I%20saw%20your%20GitHub%20profile%20and%20would%20like%20to%20connect%20regarding%20a%20Frontend%20Engineering%20role.)**.
